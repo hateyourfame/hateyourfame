@@ -12,6 +12,13 @@
 | 💬 [LeadBot](https://github.com/hateyourfame/lead-bot) | Бот и API для приёма заявок | Python · aiogram · aiohttp |
 | 🛍️ [VERNO SHOP](https://github.com/hateyourfame/verno-shop-bot) | Telegram-магазин с корзиной и API | Python · aiogram · FastAPI |
 
+## 🌐 Посмотреть сайты
+
+- [Открыть BARBER CLUB](https://hateyourfame.github.io/barber-club/)
+- [Открыть BLACKLINE DETAILING](https://hateyourfame.github.io/blackline-detailing/)
+
+Это демонстрационные версии: настоящие заявки не отправляются и не сохраняются.
+
 ## 🛠️ Что мне интересно
 
 - Разработка сайтов и интерактивных интерфейсов.
